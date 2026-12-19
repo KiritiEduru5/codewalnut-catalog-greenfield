@@ -1,0 +1,97 @@
+:root {
+  --bs-primary: #4f46e5;
+  --bs-primary-rgb: 79, 70, 229;
+  --bs-link-color: #4f46e5;
+  --app-bg: #f4f5fb;
+  --app-ink: #1e1b4b;
+}
+
+body {
+  background: var(--app-bg);
+  color: var(--app-ink);
+}
+
+.btn-primary,
+.btn-outline-primary:hover,
+.btn-outline-primary:active {
+  --bs-btn-bg: #4f46e5;
+  --bs-btn-border-color: #4f46e5;
+  --bs-btn-hover-bg: #4338ca;
+  --bs-btn-hover-border-color: #4338ca;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #4f46e5;
+  --bs-btn-border-color: #4f46e5;
+  --bs-btn-hover-color: #4f46e5;
+  --bs-btn-hover-bg: #f4f5fb;
+  --bs-btn-hover-border-color: #4f46e5;
+  --bs-btn-active-color: #7c3aef;
+  --bs-btn-active-bg: #f4f5fb;
+  --bs-btn-active-border-color: #d1d5db;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 0.25rem rgba(79, 70, 229, 0.2);
+}
+
+.app-header {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 55%, #db2777 100%);
+  color: #fff;
+  padding: 2rem 0 4.5rem;
+}
+.app-header p {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.app-card {
+  background: #fff;
+  border: 0;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(30, 27, 75, 0.1);
+}
+.app-card-overlap {
+  margin-top: -3rem;
+}
+
+.table > thead th {
+  background: #eef0ff;
+  color: #3730a3;
+  border-bottom: 0;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+  --bs-table-bg-type: #f8f9ff;
+}
+
+.table > tbody > tr:hover > * {
+  --bs-table-bg-state: #eef0ff;
+}
+
+.price {
+  font-weight: 600;
+  color: #047857;
+}
+
+.badge-cat {
+  font-weight: 600;
+  padding: 0.4em 0.75em;
+  border-radius: 999px;
+}
+
+.badge-TOOLS { background: #ffedd5; color: #9a3412; }
+.badge-OFFICE { background: #dbeafe; color: #1e40af; }
+.badge-ELECTRONICS { background: #ede9fe; color: #5b21b6; }
+.total-pill {
+  display: inline-block;
+  background: #eef0ff;
+  color: #3730a3;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 0.15rem 0.8rem;
+}
